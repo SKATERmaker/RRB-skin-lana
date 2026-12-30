@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "skins": [
+    {
+      "id": "Lana",
+      "name": "Lana",
+      "author": "SKATERmaker",
+      "description": "Lana convertido para .rrbskins.",
+      "category": "Personagem",
+      "sizeMB": 6.0,
+      "version": "1.0",
+      "previewUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-lana/main/assets/Lana.jpg",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-skin-lana/main/skins/Lana.rrbskins",
+      "mobileWeight": "medio",
+      "meshes": 0,
+      "textures": 0
+    }
+  ]
+}
